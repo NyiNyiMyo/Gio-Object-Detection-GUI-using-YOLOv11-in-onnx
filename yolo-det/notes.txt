@@ -1,0 +1,8 @@
+cd yolo-det
+
+go mod init makers-yolo
+go get gioui.org@v0.10.3 github.com/yalue/onnxruntime_go@v1.36.0 golang.org/x/image
+go mod tidy
+go run .
+go build -ldflags "-H windowsgui" -o yolo.exe .
+
